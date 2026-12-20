@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "title": "Ковалёва Ирина Петровна",
+    "subject": "Терапевтическое отделение",
+    "priority": 2,
+    "estimatedHours": 12,
+    "completed": true
+  },
+  {
+    "id": 2,
+    "title": "Мельников Артём Сергеевич",
+    "subject": "Хирургическое отделение",
+    "priority": 1,
+    "estimatedHours": 7,
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Сафина Гульнара Равилевна",
+    "subject": "Кардиологическое отделение",
+    "priority": 1,
+    "estimatedHours": 14,
+    "completed": false
+  },
+  {
+    "id": 4,
+    "title": "Гордеев Виктор Ильич",
+    "subject": "Терапевтическое отделение",
+    "priority": 3,
+    "estimatedHours": 9,
+    "completed": true
+  },
+  {
+    "id": 5,
+    "title": "Ткаченко Ольга Владимировна",
+    "subject": "Неврологическое отделение",
+    "priority": 2,
+    "estimatedHours": 16,
+    "completed": false
+  },
+  {
+    "id": 6,
+    "title": "Белов Максим Андреевич",
+    "subject": "Хирургическое отделение",
+    "priority": 2,
+    "estimatedHours": 5,
+    "completed": true
+  },
+  {
+    "id": 7,
+    "title": "Ерёмина Наталья Олеговна",
+    "subject": "Кардиологическое отделение",
+    "priority": 3,
+    "estimatedHours": 11,
+    "completed": true
+  },
+  {
+    "id": 8,
+    "title": "Аскеров Тимур Ренатович",
+    "subject": "Терапевтическое отделение",
+    "priority": 1,
+    "estimatedHours": 8,
+    "completed": false
+  },
+  {
+    "id": 9,
+    "title": "Литвинова Дарья Викторовна",
+    "subject": "Неврологическое отделение",
+    "priority": 3,
+    "estimatedHours": 21,
+    "completed": false
+  },
+  {
+    "id": 10,
+    "title": "Панкратов Сергей Юрьевич",
+    "subject": "Хирургическое отделение",
+    "priority": 1,
+    "estimatedHours": 6,
+    "completed": true
+  },
+  {
+    "id": 11,
+    "title": "Романова Елена Алексеевна",
+    "subject": "Кардиологическое отделение",
+    "priority": 2,
+    "estimatedHours": 13,
+    "completed": false
+  },
+  {
+    "id": 12,
+    "title": "Зайцев Пётр Михайлович",
+    "subject": "Терапевтическое отделение",
+    "priority": 3,
+    "estimatedHours": 4,
+    "completed": true
+  },
+  {
+    "id": 13,
+    "title": "Ким Анастасия Дмитриевна",
+    "subject": "Неврологическое отделение",
+    "priority": 1,
+    "estimatedHours": 18,
+    "completed": true
+  },
+  {
+    "id": 14,
+    "title": "Мамедов Руслан Эльдарович",
+    "subject": "Хирургическое отделение",
+    "priority": 2,
+    "estimatedHours": 10,
+    "completed": false
+  }
+]
